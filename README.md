@@ -1,12 +1,17 @@
 🚀 Managenix - Next-Gen Student Management System
+
 🌟 Overview
 Managenix is a cutting-edge student management system designed to transform educational administration by automating student records, fee tracking, and placement management. This cloud-integrated, AI-ready platform enhances efficiency, security, and user experience, enabling institutions to focus on education while we handle the logistics.
 
 🔥 Key Features
 ✅ Intelligent Student Profiles – Centralized records for academics, attendance, and personal data.
+
 ✅ Automated Fee Management – Secure payments, invoice tracking, and real-time notifications.
+
 ✅ Smart Placement Tracking – AI-powered analytics on job opportunities, applications, and success rates.
+
 ✅ Advanced Security – Role-based authentication, encrypted databases, and multi-factor login.
+
 ✅ AI-Powered Chatbot – Instant student support with intelligent query resolution.
 ✅ Cloud-Backed Data Storage – Seamless access across devices with real-time synchronization.
 
